@@ -44,7 +44,7 @@ See [`hardware/bom.md`](hardware/bom.md) for the full parts list.
 
 ## Wiring
 
-![Wiring photo](hardware/wiring_photo.jpg)
+![Wiring photo](hardware/wiring_photo.jpeg)
 
 - INA219 VIN+/VIN− sit in the panel's current path, before the input
   capacitor, so current and voltage readings reflect the panel itself rather
