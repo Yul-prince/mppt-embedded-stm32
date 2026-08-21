@@ -91,8 +91,7 @@ MPP; a smaller step is more stable at steady state but slower to get there.
 
 ### Disturbance / re-convergence test
 
-Once settled at MPP, the panel's lighting was changed mid-run (marked on the
-plot). The algorithm re-tracks to the new MPP without any manual
+Once settled at MPP, the panel's lighting was changed mid-run. The algorithm re-tracks to the new MPP without any manual
 intervention, demonstrating adaptive tracking rather than convergence to a
 single fixed point.
 
