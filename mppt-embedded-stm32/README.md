@@ -117,7 +117,7 @@ results/     Generated PNG plots for each test run
 
 ## Known limitations / future work
 
-- Tested primarily under [outdoor sunlight / describe conditions] rather
+- Tested primarily under outdoor sunlight rather
   than controlled standard test conditions (STC), so absolute power numbers
   vary with real irradiance.
 - No converter efficiency measurement yet — would need a second sensor on
