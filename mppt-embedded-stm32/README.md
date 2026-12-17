@@ -35,10 +35,10 @@ Power Point (MPP) as conditions change.
 | Current/power sensor | INA219 breakout (I2C, high-side, 0.1Ω / "R100" shunt) |
 | Solar panel | Vmp = 18 V, Imp = 0.56 A, Voc = 21.2 V, Isc = 0.62 A |
 | Converter topology | Boost converter, fixed-frequency PWM (TIM2) |
-| MOSFET | [IRLZ44] |
-| Diode | [1N5822] |
-| Inductor | [220UH (2A)] |
-| Output capacitor | [220UF (50V)] |
+| MOSFET | IRLZ44 |
+| Diode | 1N5822 |
+| Inductor | 220UH (2A) |
+| Output capacitor | 220UF (50V) |
 
 See [`hardware/bom.md`](hardware/bom.md) for the full parts list.
 
